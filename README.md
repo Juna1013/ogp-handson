@@ -2,6 +2,12 @@
 
 OGP Handson は、Astro と Satori を使って記事ごとの OGP 画像をビルド時に生成するハンズオンのために用意されたブログサンプルです。
 
+## Article 📝
+
+ハンズオンの解説記事は Qiita で公開しています。
+
+- <https://qiita.com/juna1013/items/2b8df49e91f6d6885ec7>
+
 ## Setup locally 🖥️
 
 OGP Handson の開発環境をローカルで立ち上げる場合は以下の手順に従ってください。
